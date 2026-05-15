@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hand-Controlled Water Bubble</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <video id="cameraFeed" autoplay playsinline muted></video>
+      <canvas id="bubbleCanvas"></canvas>
+      <section id="hud" class="hidden">
+        <div><span>Gesture:</span> <strong id="hudGesture">none</strong></div>
+        <div><span>Bubbles:</span> <strong id="hudCount">0</strong></div>
+        <div><span>FPS:</span> <strong id="hudFps">0</strong></div>
+      </section>
+      <section id="status">
+        <h1>Hand-Controlled Water Bubble</h1>
+        <p id="statusMessage">Requesting camera access...</p>
+        <button id="startButton">Start Camera</button>
+      </section>
+    </main>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
